@@ -1,10 +1,9 @@
-﻿#include <iostream>
-#include <windows.h>
+#include <iostream>
+#include <clocale>
 
 int main()
 {
-    SetConsoleCP(1251);
-    SetConsoleOutputCP(1251);
+    setlocale(LC_ALL, "Russian");
 
     const double PI = 3.14159265;
     double R;
@@ -16,7 +15,7 @@ int main()
     double S = PI * R * R;
 
     std::cout << "Длина окружности равна " << L
-        << " и площадь окружности равна " << S << std::endl;
+              << " и площадь окружности равна " << S << std::endl;
 
     return 0;
 }
