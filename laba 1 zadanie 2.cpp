@@ -1,10 +1,9 @@
-﻿#include <iostream>
-#include <windows.h>
+#include <iostream>
+#include <clocale>
 
 int main()
 {
-    SetConsoleCP(1251);
-    SetConsoleOutputCP(1251);
+    setlocale(LC_ALL, "Russian");
 
     bool X = false, Y = false, Z = true;
 
